@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Submit Project - Website</title>
+    <link rel="icon" type="image/png" href="Icons/dashboard.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="parent">
+ 
+    <header class="top">
+        <div class="header-left">
+            <span class="app-brand-name">Submit Project</span>
+        </div>
+        <div class="header-right">
+            <!-- Live clock -->
+            <span id="liveClock" class="live-clock">Loading time...</span>
+            <!-- light and dark mode -->
+            <button type="button" id="themeToggle" class="theme-toggle">Dark mode</button>
+            <div class="profile-avatar" aria-label="Your profile">K</div>
+        </div>
+    </header>
+ 
+    <nav class="navigation">
+        <div class="nav-logo">
+            <a href="#" id="menuToggle" aria-label="Toggle menu">
+                <img src="Icons/hamburger.png" alt="" class="sidebar-logo">
+            </a>
+        </div>
+        <ul id="navLinks">
+            <li><a class="cbrowse" href="index.html">Browse</a></li>
+            <li><a class="cprojects" href="interested.html">Interested</a></li>
+            <li><a class="cmessages" href="messages.html">Messages</a></li>
+            <li><a class="ctutorial" href="tutorial.html">Tutorial</a></li>
+            <li><a class="csupport" href="support.html">Support</a></li>
+            <!-- NEW CHALLENGE #12: Current page link for project submission. -->
+            <li><a class="csubmit" href="submit-project.html" aria-current="page">Submit Project</a></li>
+        </ul>
+    </nav>
+ 
+    <main class="div3">
+        <h2 class="welcome-text">Share your work</h2>
+        <div class="dashboard-grid">
+            <div class="stat-card">
+                <h4>Showcase a project you have created. Fill in the details below to prepare your submission.</h4>
+            </div>
+
+            <!-- NEW CHALLENGE #12 FEATURE 1: Project submission form. -->
+            <section class="project-form-card">
+                <form id="projectForm" class="project-form">
+                    <label for="projectTitle">Project title</label>
+                    <input type="text" id="projectTitle" name="projectTitle" placeholder="Enter your project title" required>
+
+                    <label for="projectDescription">Project description</label>
+                    <textarea id="projectDescription" name="projectDescription" rows="5" placeholder="Describe what your project does..." required></textarea>
+
+                    <label for="projectCategory">Project category</label>
+                    <select id="projectCategory" name="projectCategory" required>
+                        <option value="">Choose a category</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Mobile Application">Mobile Application</option>
+                        <option value="Desktop Application">Desktop Application</option>
+                        <option value="Game Development">Game Development</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="projectTechnologies">Technologies used</label>
+                    <input type="text" id="projectTechnologies" name="projectTechnologies" placeholder="Example: HTML, CSS, JavaScript" required>
+
+                    <label for="projectFiles">Select project files</label>
+                    <input type="file" id="projectFiles" name="projectFiles" multiple>
+                    <small class="project-help">You can select one or more files. This frontend demo records the selected file names only; it does not upload files to a server.</small>
+
+                    <!-- NEW CHALLENGE #12 FEATURE 2: Image selection and preview (W3Schools How To: Modal Image). -->
+                    <label for="projectImages">Project images</label>
+                    <input type="file" id="projectImages" name="projectImages" accept="image/*" multiple>
+                    <small class="project-help">Choose images to preview them before submitting. Select a preview to view it larger.</small>
+                    <div id="imagePreview" class="image-preview" aria-live="polite"></div>
+
+                    <!-- NEW CHALLENGE #12 FEATURE 2: Image modal shown when a preview is clicked. -->
+                    <div id="imageModal" class="image-modal" role="dialog" aria-modal="true" aria-label="Project image preview" hidden>
+                        <button type="button" id="closeImageModal" class="image-modal-close" aria-label="Close image preview">&times;</button>
+                        <img id="modalImage" src="" alt="Larger project preview">
+                    </div>
+
+                    <label for="projectGithub">GitHub repository link</label>
+                    <input type="url" id="projectGithub" name="projectGithub" placeholder="https://github.com/username/project">
+
+                    <label for="projectDemo">Live demo link</label>
+                    <input type="url" id="projectDemo" name="projectDemo" placeholder="https://example.com">
+
+                    <button type="submit" class="contact-btn">Submit project</button>
+                    <p id="projectStatus" class="project-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+ 
+</div>
+<script src="script.js"></script>
+</body>
+</html>

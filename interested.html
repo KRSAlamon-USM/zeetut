@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interested - Website</title>
+    <link rel="icon" type="image/png" href="Icons/aboutus.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="parent">
+ 
+    <header class="top">
+        <div class="header-left">
+            <span class="app-brand-name">Interested</span>
+        </div>
+        <div class="header-right">
+            <!-- Live clock -->
+            <span id="liveClock" class="live-clock">Loading time...</span>
+            <!-- light and dark mode -->
+            <button type="button" id="themeToggle" class="theme-toggle">Dark mode</button>
+            <div class="profile-avatar" aria-label="Your profile">K</div>
+        </div>
+    </header>
+ 
+    <nav class="navigation">
+        <div class="nav-logo">
+            <a href="#" id="menuToggle" aria-label="Toggle menu">
+                <img src="Icons/hamburger.png" alt="" class="sidebar-logo">
+            </a>
+        </div>
+        <ul id="navLinks">
+            <li><a class="cbrowse" href="index.html">Browse</a></li>
+            <li><a class="cprojects" href="interested.html" aria-current="page">Interested</a></li>
+            <li><a class="cmessages" href="messages.html">Messages</a></li>
+            <li><a class="ctutorial" href="tutorial.html">Tutorial</a></li>
+            <li><a class="csupport" href="support.html">Support</a></li>
+            <!-- NEW CHALLENGE #12: Link to the project submission page. -->
+            <li><a class="csubmit" href="submit-project.html">Submit Project</a></li>
+        </ul>
+    </nav>
+ 
+    <main class="div3">
+        <div class="dashboard-grid">
+            <div class="stat-card">
+                <h4>Your favorites show up below.</h4>
+            </div>
+            <div class="stat-card1"><a class="favs" href="#">Developer 1</a></div>
+            <div class="stat-card1"><a class="favs" href="#">Developer 2</a></div>
+        </div>
+    </main>
+ 
+</div>
+<script src="script.js"></script>
+</body>
+</html>
